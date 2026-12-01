@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Cari Profil GitHub</title>
+    <!-- Menghubungkan ke file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="box">
+        <h3>Cari User GitHub</h3>
+        <input type="text" id="username" placeholder="Masukkan id Github disini...">
+        <button onclick="cekGithub()">Cari</button>
+
+        <p id="info" style="color: gray;"></p>
+
+        <div id="hasil" class="profile" style="display: none;">
+            <img id="avatar" src="" alt="Foto">
+            <h4 id="nama"></h4>
+            <p id="bio"></p>
+            <p>Repositori: <span id="repo"></span></p>
+            <a id="link" href="" target="_blank">Buka Profil</a>
+        </div>
+    </div>
+
+    <!-- Menghubungkan ke file JavaScript eksternal -->
+    <script src="script.js"></script>
+</body>
+</html>
